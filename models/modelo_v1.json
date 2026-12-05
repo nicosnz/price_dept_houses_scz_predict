@@ -1,0 +1,81 @@
+{
+  "version": "v1",
+  "fecha": "2026-12-04",
+  "modelo": "polinomial grado 2 + Ridge(10), log del precio",
+  "entradas": [
+    "m2Built",
+    "m2Terrain",
+    "bedrooms",
+    "bathrooms",
+    "garage",
+    "n_comodidades",
+    "condominium",
+    "latitude",
+    "longitude",
+    "created_at",
+    "tipo",
+    "zona",
+    "estado",
+    "dolar"
+  ],
+  "avisos_train": 1955,
+  "sha256_train": "c1dd74c9d7d91fe1a3277880a8ff4f5cf3e1bec26f1a2623cf0de6ab1feeebd8",
+  "intervalo": {
+    "nivel": 0.8,
+    "cobertura_test": 0.8031914893617021,
+    "factor_bajo": 0.6965387113081876,
+    "factor_alto": 1.4764356515875936
+  },
+  "metricas_test": {
+    "MAE": 62725.21184527074,
+    "mediano": 26857.317952371915,
+    "RMSE": 126811.441854547,
+    "R2": 0.7267538366451091,
+    "error_pct_mediano": 0.20388547587417538,
+    "casas": 79822.12834623526,
+    "deptos": 36386.71885729834,
+    "MAE_ic95": [
+      51987.726567519465,
+      82194.94883611132
+    ]
+  },
+  "rangos_train": {
+    "m2Built": [
+      25.66,
+      2000.0
+    ],
+    "precio": [
+      16000.0,
+      2900000.0
+    ],
+    "bedrooms": [
+      0.0,
+      5.0
+    ],
+    "bathrooms": [
+      1.0,
+      3.0
+    ]
+  },
+  "zonas": [
+    "Centro",
+    "Ciudadelas",
+    "Doble via la guardia",
+    "Equipetrol",
+    "Este",
+    "Hamacas",
+    "Las palmas",
+    "Norte",
+    "Oeste",
+    "Polanco",
+    "Remanso",
+    "Sur",
+    "Urbari",
+    "Urubó"
+  ],
+  "versiones": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}

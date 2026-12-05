@@ -1,0 +1,124 @@
+{
+  "tipico": {
+    "Casa": {
+      "m2Built": 270.0,
+      "m2Terrain": 359.0,
+      "bedrooms": 4.0,
+      "bathrooms": 3.0,
+      "garage": 2.0,
+      "n_comodidades": 6.0,
+      "latitude": -17.7583728,
+      "longitude": -63.18481098552439,
+      "zona": "Norte",
+      "estado": "Excelente estado",
+      "dolar": "no_dice",
+      "condominium": false,
+      "created_at": "2026-05-04"
+    },
+    "Departamento": {
+      "m2Built": 73.0,
+      "m2Terrain": 0.0,
+      "bedrooms": 2.0,
+      "bathrooms": 2.0,
+      "garage": 0.0,
+      "n_comodidades": 5.0,
+      "latitude": -17.7658569,
+      "longitude": -63.192186562762814,
+      "zona": "Equipetrol",
+      "estado": "Excelente estado",
+      "dolar": "no_dice",
+      "condominium": true,
+      "created_at": "2026-05-06"
+    }
+  },
+  "faltantes": {
+    "coordenadas": 0.007161125319693095,
+    "terreno_casas": 0.059166666666666666,
+    "estado": 0.0020460358056265983
+  },
+  "entrenamiento": {
+    "mediana_log_m2": 5.1647859739235145,
+    "desvio_log_m2": 0.930783551651686,
+    "mediana_log_precio": 12.0015054797889,
+    "sesgo_mediano_log": 0.007866458466185833,
+    "proporcion_casas": 0.6138107416879796
+  },
+  "zonas": {
+    "Centro": {
+      "latitude": -17.7854428,
+      "longitude": -63.1830821,
+      "avisos": 71
+    },
+    "Ciudadelas": {
+      "latitude": -17.784316279508225,
+      "longitude": -63.12954238997193,
+      "avisos": 6
+    },
+    "Doble via la guardia": {
+      "latitude": -17.8228614,
+      "longitude": -63.228160461046656,
+      "avisos": 20
+    },
+    "Equipetrol": {
+      "latitude": -17.76565482670923,
+      "longitude": -63.19625840879122,
+      "avisos": 295
+    },
+    "Este": {
+      "latitude": -17.778895833788386,
+      "longitude": -63.13281658287852,
+      "avisos": 133
+    },
+    "Hamacas": {
+      "latitude": -17.7506589,
+      "longitude": -63.16934329999999,
+      "avisos": 49
+    },
+    "Las palmas": {
+      "latitude": -17.8017705,
+      "longitude": -63.20763399999999,
+      "avisos": 42
+    },
+    "Norte": {
+      "latitude": -17.7423704,
+      "longitude": -63.17034135,
+      "avisos": 546
+    },
+    "Oeste": {
+      "latitude": -17.786499,
+      "longitude": -63.2169621,
+      "avisos": 189
+    },
+    "Polanco": {
+      "latitude": -17.8043734,
+      "longitude": -63.1634748,
+      "avisos": 7
+    },
+    "Remanso": {
+      "latitude": -17.70980372078177,
+      "longitude": -63.1733732,
+      "avisos": 90
+    },
+    "Sur": {
+      "latitude": -17.8128324,
+      "longitude": -63.18214751235975,
+      "avisos": 170
+    },
+    "Urbari": {
+      "latitude": -17.7977511,
+      "longitude": -63.198614799999994,
+      "avisos": 20
+    },
+    "Urubó": {
+      "latitude": -17.7498234,
+      "longitude": -63.22552564476993,
+      "avisos": 303
+    }
+  },
+  "confianza": {
+    "limite_estimado": 319606.1826537746,
+    "casas_caras_mae_cv": 218764.7483308039,
+    "resto_mae_cv": 37507.45011379964,
+    "casas_caras_avisos": 457
+  }
+}
