@@ -1,0 +1,12 @@
+pandas
+requests
+scikit-learn
+matplotlib
+scipy
+statsmodels
+joblib
+xgboost
+fastapi
+uvicorn[standard]
+httpx
+opentelemetry-api<1.46
